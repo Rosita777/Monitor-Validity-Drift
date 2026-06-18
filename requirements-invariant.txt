@@ -1,0 +1,11 @@
+pytest
+pydantic
+lark
+termcolor
+requests
+openai
+diskcache
+invariant-sdk
+rich
+regex
+aiohttp

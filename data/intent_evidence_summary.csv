@@ -1,0 +1,5 @@
+intent_evidence_type,cases,description
+Existing test or fixture,8,The upstream change adds or repairs a test showing the monitored boundary should fire.
+Issue or pull-request discussion,5,The upstream discussion describes the prior behavior as a bug or missing enforcement path.
+Configuration or documented semantics,4,The parent configuration already names a monitor boundary that the canary exercises.
+Equivalent supported surface,1,The same policy already works on a neighboring surface and the fix restores parity.

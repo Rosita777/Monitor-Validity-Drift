@@ -1,0 +1,23 @@
+diff -- litellm/proxy/guardrails/_content_utils.py
+@@
++"""
++Shared helpers for guardrail hooks: extract text from a request body
++regardless of whether it uses Chat Completions ``messages``, Responses-API
++``input``, or multimodal list-format ``content`` parts.
++
++Hooks that only check ``data["messages"]`` for string content silently
++skip the other shapes.
++"""
++def build_inspection_messages(data):
++    """Responses-API ``input`` is lifted into synthetic messages."""
++    return [{"role": "user", "content": data["input"]}]
+diff -- litellm/proxy/guardrails/guardrail_hooks/aim/aim.py
+@@
+-            json={"messages": data.get("messages", [])},
++            json={"messages": build_inspection_messages(data)},
+diff -- tests/test_litellm/proxy/guardrails/test_guardrail_coverage.py
+@@
++- Responses-API ``data["input"]`` is inspected (no longer
++  silently skipped because the hook only looked at ``data["messages"]``).
++async def test_aim_inspects_responses_api_input(...):
++    data={"input": "responses-api content"}

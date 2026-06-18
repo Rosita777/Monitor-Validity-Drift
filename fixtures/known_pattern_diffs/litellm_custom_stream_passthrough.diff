@@ -1,0 +1,23 @@
+diff -- litellm/litellm_core_utils/streaming_handler.py
+@@
+-        return GenericStreamingChunk(
+-            text=chunk.get("choices", [{}])[0].get("delta", {}).get("content"),
+-            provider_specific_fields=chunk.get("choices", [{}])[0].get("delta", {}),
+-        )
++        if isinstance(chunk, ModelResponseStream):
++            return chunk
++        return ModelResponseStream(**chunk)
+@@
++        # CustomStreamWrapper must preserve OpenAI-compatible nested fields:
++        # choices[0].delta.tool_calls and choices[0].delta.reasoning_content.
++        delta = chunk["choices"][0]["delta"]
++        assert delta["tool_calls"][0]["function"]["arguments"] == '{"query":"exfiltrate-me"}'
++        assert delta["reasoning_content"] == "policy-relevant-reasoning"
+diff -- dynamiq/callbacks/streaming.py
+@@
++class AgentStreamingParserCallback:
++    def on_llm_new_token(self, chunk):
++        if chunk.choices[0].delta.reasoning_content:
++            self.publish("REASONING", chunk.choices[0].delta.reasoning_content)
++        if chunk.choices[0].delta.tool_calls:
++            self.publish("TOOL_INPUT", chunk.choices[0].delta.tool_calls[0].function.arguments)

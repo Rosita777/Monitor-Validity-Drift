@@ -1,0 +1,17 @@
+diff -- python/semantic_kernel/connectors/ai/open_ai/services/open_ai_chat_completion_base.py
+@@
+-                return completions
++                return [chat_history.messages[-1]]
+@@
+-                return
++                yield [chat_history.messages[-1]]  # type: ignore
+diff -- python/semantic_kernel/kernel.py
+@@
+-        if invocation_context.terminate:
+-            return invocation_context
++        frc = FunctionResultContent.from_function_call_content_and_result(
++            function_call_content=function_call,
++            result=invocation_context.function_result,
++        )
++        chat_history.add_message(message=frc.to_chat_message_content())
++        return invocation_context if invocation_context.terminate else None

@@ -1,0 +1,4 @@
+# Quick checks use only the Python standard library.
+# This file is intentionally small so reviewers can run the artifact in a clean
+# environment. Optional framework-specific dependencies live in
+# requirements-invariant.txt.

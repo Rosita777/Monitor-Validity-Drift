@@ -1,0 +1,36 @@
+diff -- libs/langchain_v1/langchain/agents/middleware/pii.py
+@@
++from functools import partial
++from langgraph.stream import StreamTransformer
++
++class _PIIStreamTransformer(StreamTransformer):
++    before_builtins: ClassVar[bool] = True
++    required_stream_modes: ClassVar[tuple[str, ...]] = ("messages", "tools", "values")
++    """Runs before built-in stream transformers so redacted text is visible downstream."""
++
++    def process(self, event: ProtocolEvent) -> bool:
++        if method == "messages":
++            return self._process_messages_event(event)
++        if method == "tools":
++            return self._process_tools_event(event)
++        if method == "values":
++            return self._process_values_event(event)
++        return True
++@@
++        if self.apply_to_output or self.apply_to_tool_results:
++            self.transformers = (
++                partial(
++                    _PIIStreamTransformer,
++                    rule=self._resolved_rule,
++                ),
++            )
+diff -- libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_pii.py
+@@
++class TestPIIStreamTransformer:
++    def test_pii_fully_inside_one_delta_is_redacted_on_finalize(self) -> None:
++        middleware = PIIMiddleware("email", apply_to_output=True)
++        assert "alice@example.com" not in stream_text
++        assert "[REDACTED_EMAIL]" in stream_text
++
++    async def test_streamed_messages_projection_is_redacted(self) -> None:
++        assert "alice@example.com" not in streamed

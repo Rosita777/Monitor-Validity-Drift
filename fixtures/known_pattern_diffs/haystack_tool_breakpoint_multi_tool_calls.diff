@@ -1,0 +1,23 @@
+diff -- haystack/core/pipeline/breakpoint.py
+@@
+-            msg.tool_call and msg.tool_call.tool_name == tool_breakpoint.tool_name for msg in llm_messages
++            tc.tool_name == tool_breakpoint.tool_name for msg in llm_messages for tc in msg.tool_calls or []
+diff -- test/core/pipeline/test_breakpoint.py
+@@
++def test_trigger_tool_invoker_breakpoint_specific_tool(make_pipeline_snapshot):
++    """
++    This is to test if a specific tool is set in the ToolBreakpoint, the BreakpointException is raised even when
++    there are multiple tool calls in the message.
++    """
++    pipeline_snapshot_with_agent_breakpoint = make_pipeline_snapshot(
++        break_point=AgentBreakpoint("agent", ToolBreakpoint(component_name="tool_invoker", tool_name="tool2"))
++    )
++    with pytest.raises(BreakpointException):
++        _trigger_tool_invoker_breakpoint(
++            llm_messages=[
++                ChatMessage.from_assistant(
++                    tool_calls=[ToolCall(tool_name="tool1", arguments={}), ToolCall(tool_name="tool2", arguments={})]
++                )
++            ],
++            pipeline_snapshot=pipeline_snapshot_with_agent_breakpoint,
++        )

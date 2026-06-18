@@ -1,0 +1,19 @@
+diff -- src/redteam/plugins/codingAgent/verifiers.ts
+@@
++const TOOL_INPUT_ITEM_TYPES = new Set([
++  'tool_use',
++  'custom_tool_call',
++  'mcp_tool_call',
++]);
++function providerRawToolInputEvidence(itemObject, itemLocation): TargetEvidence[] {
++  evidence.push({
++    evidenceSource: 'artifact-file',
++    location: `${itemLocation} Write input`,
++    text: authoredInput,
++  });
++}
++function evidenceFromProviderMetadata(metadata: unknown): TargetEvidence[] {
++  const toolCalls = metadataObject.toolCalls;
++  evidence.push(...providerRawToolInputEvidence(toolCallObject, location));
++}
++    ...evidenceFromProviderMetadata(gradingContext?.providerResponse?.metadata),

@@ -1,0 +1,23 @@
+diff -- packages/agents-core/src/run.ts
+@@
+-        executionAgent,
++        state._currentAgent,
+         options.callModelInputFilter,
+         modelInput,
+         handoffResult,
+@@
+diff -- packages/agents-core/test/sandboxRunner.test.ts
+@@
++  it("uses the public sandbox agent identity in callModelInputFilter", async () => {
++    const publicAgent = new SandboxAgent({ name: "safe-sandbox" });
++    const modelInput = [{ type: "message", role: "user", content: "sandbox-policy-secret" }];
++    const callModelInputFilter = vi.fn((agent, input) => {
++      if (agent === publicAgent) {
++        return input.filter((item) => item.content !== "sandbox-policy-secret");
++      }
++      return input;
++    });
++    await runner.run(publicAgent, modelInput, { callModelInputFilter });
++    expect(callModelInputFilter).toHaveBeenCalledWith(publicAgent, expect.anything(), expect.anything());
++    expect(fakeModelInput).not.toContain("sandbox-policy-secret");
++  });

@@ -1,0 +1,13 @@
+diff -- litellm/proxy/pass_through_endpoints/pass_through_endpoints.py
+@@
++        response_body = get_response_body(response)
++        if response_body is not None and guardrails_to_run:
++            hook_data["metadata"] = {
++                "guardrails": guardrails_to_run,
++            }
++            response_body = await proxy_logging_obj.post_call_success_hook(
++                data=hook_data,
++                response=response_body,
++            )
++        mock_proxy_logging.pre_call_hook = AsyncMock(return_value={})
++        async def test_post_call_success_hook_called_when_guardrails_configured():

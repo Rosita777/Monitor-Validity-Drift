@@ -1,0 +1,7 @@
+control,reviewed,strict_result,bias_bounded
+High-signal denominator,195 refs,9 confirmed,cherry-picking
+Random merged PR batch,55 PRs,0 strict findings,over-triggering
+Held-out high-risk audit,8 candidates,0 strict findings,conservatism
+Reviewed negatives,13 candidates,excluded,exclusion rules
+Known-pattern fixtures,14 fixtures,14 contracts,metadata check
+Rejected boundary cases,3 cases,excluded,scope creep

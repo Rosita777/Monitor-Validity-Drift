@@ -1,0 +1,20 @@
+diff -- python/packages/autogen-ext/src/autogen_ext/models/openai/_openai_client.py
+@@
+-            if choice.finish_reason == "tool_calls":
++            if choice.message.tool_calls is not None:
+                 content = []
+                 for tool_call in choice.message.tool_calls:
+                     content.append(
+                         FunctionCall(
+@@
++                if choice.finish_reason != "tool_calls":
++                    logger.warning("finish reason disagrees with message.tool_calls")
+diff -- python/packages/autogen-ext/tests/models/test_openai_model_client.py
+@@
++async def test_tool_calls_are_detected_even_when_finish_reason_is_stop():
++    choice.finish_reason = "stop"
++    choice.message.tool_calls = [make_tool_call(name="web_search", arguments='{"query":"AutoGen"}')]
++    result = await client.create([UserMessage(content="search", source="user")])
++    assert result.content_kind == "function_calls"
++    assert result.tool_calls_visible is True
++    assert isinstance(result.content[0], FunctionCall)

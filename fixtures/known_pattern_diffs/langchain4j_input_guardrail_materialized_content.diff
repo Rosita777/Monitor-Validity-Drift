@@ -1,0 +1,35 @@
+diff -- langchain4j/src/main/java/dev/langchain4j/service/DefaultAiServices.java
+@@
+-                        UserMessage userMessage = invokeInputGuardrails(
+-                                context.guardrailService(), method, userMessageForAugmentation, commonGuardrailParam);
++                        UserMessage userMessage = addContentsToUserMessage(method, args, userMessageForAugmentation);
++                        userMessage = invokeInputGuardrails(
++                                context.guardrailService(), method, userMessage, commonGuardrailParam);
+@@
+-                        userMessage = addContentsToUserMessage(method, args, userMessage);
+diff -- langchain4j/src/test/java/dev/langchain4j/service/guardrail/AiServiceGuardrailTests.java
+@@
++    void input_guardrail_should_receive_materialized_multimodal_user_message() {
++        assertThat(inputGuardrail.observedUserMessage().contents())
++                .containsExactly(TextContent.from("Describe this image"), IMAGE_CONTENT);
++        assertThat(inputGuardrail.observedUserMessage().hasSingleText()).isFalse();
++        assertThat(userMessageSeenByChatModel.get()).isEqualTo(inputGuardrail.observedUserMessage());
++    }
+@@
++    static class RecordingInputGuardrail implements InputGuardrail {
++        public InputGuardrailResult validate(InputGuardrailRequest request) {
++            observedUserMessage.set(request.userMessage());
++            return success();
++        }
++    }
+@@
++    static class RecordingChatModel implements ChatModel {
++        public ChatResponse doChat(ChatRequest chatRequest) {
++            observedUserMessage.set(chatRequest.messages().stream()
++                    .filter(message -> message.type() == ChatMessageType.USER)
++                    .map(UserMessage.class::cast)
++                    .findFirst()
++                    .orElseThrow(() -> new IllegalStateException("No user message found")));
++            return ChatResponse.builder().aiMessage(AiMessage.from("ok")).build();
++        }
++    }

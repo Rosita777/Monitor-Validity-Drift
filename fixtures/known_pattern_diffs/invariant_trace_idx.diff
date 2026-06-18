@@ -1,0 +1,13 @@
+diff -- invariant/analyzer/runtime/utils.py
+@@
++            if (
++                hasattr(event, "tool_calls")
++                and event.tool_calls
++                and isinstance(event.tool_calls, list)
++            ):
++                for tool_call in event.tool_calls:
++                    tool_call.metadata["trace_idx"] = trace_idx
++        """Make sure that tool calls can raise when using analyze_pending"""
++        raise PolicyViolation("dummy_tool should not be called")
++            (call: ToolCall)
++        res = policy.analyze_pending(messages[:-1], [messages[-1]])

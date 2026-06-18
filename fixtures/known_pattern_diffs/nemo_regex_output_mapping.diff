@@ -1,0 +1,10 @@
+diff -- nemoguardrails/library/output_mapping.py
+@@
++def _regex_blocked_mapping(result: RegexDetectionResult) -> bool:
++    """Return True (blocked) when a regex match was found."""
++    return result.get("is_match", False)
++
++@action(is_system_action=True, output_mapping=_regex_blocked_mapping)
++async def detect_regex_pattern(...):
++    matched = RegexDetectionResult(is_match=True, text="fight club")
++    """The output_mapping on detect_regex_pattern must return True (blocked)."""

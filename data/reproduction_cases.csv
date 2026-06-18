@@ -1,0 +1,4 @@
+project,case,parent_sha,fixed_sha,script,expected_parent,expected_fixed
+Invariant,pending nested tool-call metadata,13a41ed8daab6e6283116eabf42feed2ce2ea495,47df81edf3c70ddd451abfa675bdc235354a23cf,reproductions/repro_invariant_pending_tool_call.py,errors=0 flagged=false,errors=1 flagged=true
+NeMo Guardrails,regex output mapping,6cca4e44ce5d82bd6718e8bfd6c68ad2c70b79b7,a4fab4e757ff65769131807782eb561ef749c067,reproductions/repro_nemo_regex_output_mapping.py,has_output_mapping=false matched_blocked=false,has_output_mapping=true matched_blocked=true
+CrewAI,text plus tool-calls priority,c7f01048b77b2600298ab2f776334034736c4d81,25c6dedeb0a9222b8b14398f22f7d8336174cd0b,reproductions/repro_crewai_text_tool_calls.py,text masks tool calls,tool calls preserved and denied tool blocked

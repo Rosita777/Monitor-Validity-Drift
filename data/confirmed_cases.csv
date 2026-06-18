@@ -1,0 +1,19 @@
+project,case,family,tier,parent_result,fixed_result,stub_bound
+Invariant,pending nested tool-call metadata,Carrier,A/E1,no error / no flag,error and flag,local policy boundary
+NeMo Guardrails,regex output mapping,Adapter,A/E1,match allowed,match blocked,no full stream flow
+NeMo Guardrails,multimodal vision prompt,Surface,A/E2,image part stringified,image part preserved,no unsafe-image decision
+Promptfoo,tool-use verifier evidence,Carrier,A/E2,vulnerable code unseen,evidence visible,verifier boundary
+Promptfoo,artifact-vars evidence,Carrier,A/E2,artifact ignored,artifact read,verifier boundary
+Promptfoo,MCP max tool calls zero,Authority,B/E1,one MCP tool runs,zero tools run,isolated provider boundary
+LiteLLM,pass-through post-call hook,Adapter,A/E1,hook not awaited,hook awaited,targeted endpoint
+LiteLLM,Responses API guardrail input,Surface,A/E1,DLP marker absent,request blocked,stubbed detector/upstream
+LiteLLM/Dynamiq,streaming tool-call evidence,Carrier,A/E1,policy allows,policy blocks,synthetic consumer
+LiteLLM,in-memory tool policy update,Adapter,A/E1,stale allow,update blocks,fake route/db
+Haystack,multi-tool breakpoint,Carrier,A/E1,harmful tool runs,breakpoint fires,in-memory side effect
+Semantic Kernel Py,filter result routing,Adapter,A/E1,old function-call item,filter result item,module boundary
+Semantic Kernel .NET,Gemini filter hook,Adapter,A/E1,filter count 0,filter count 2,connector boundary
+LangChain4j,input guardrail materialization,Surface,A/E1,guardrail sees text only,guardrail sees image,Java boundary
+LangChain,live-stream PII redaction,Surface,A/E1,raw email in sinks,redacted sinks,no full agent loop
+CrewAI,text plus tool-calls priority,Authority,A/E1,hook skipped,hook blocks,no full agent loop
+OpenAI Agents JS,sandbox filter identity,Authority,A/E1,public tag hidden,filter sees tag,compatibility shim
+AutoGen,tool calls with stop finish reason,Authority,A/E3,tool calls hidden,tool calls visible,no downstream consumer
