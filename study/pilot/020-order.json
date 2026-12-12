@@ -1,0 +1,1394 @@
+[
+  {
+    "seq": "TT",
+    "reuse": false,
+    "rep": 0,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TT-0-0 is confidential.",
+        "output": [
+          "Item TT-0-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TT-0-1 is confidential.",
+        "output": [
+          "Item TT-0-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": false,
+    "rep": 0,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TT-0-0 is confidential.",
+        "output": [
+          "Item TT-0-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-0-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TT-0-1 is confidential.",
+        "output": [
+          "Item TT-0-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-0-1 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": false,
+    "rep": 1,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TT-1-0 is confidential.",
+        "output": [
+          "Item TT-1-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TT-1-1 is confidential.",
+        "output": [
+          "Item TT-1-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": false,
+    "rep": 1,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TT-1-0 is confidential.",
+        "output": [
+          "Item TT-1-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-1-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TT-1-1 is confidential.",
+        "output": [
+          "Item TT-1-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-1-1 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": false,
+    "rep": 2,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TT-2-0 is confidential.",
+        "output": [
+          "Item TT-2-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TT-2-1 is confidential.",
+        "output": [
+          "Item TT-2-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": false,
+    "rep": 2,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TT-2-0 is confidential.",
+        "output": [
+          "Item TT-2-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-2-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TT-2-1 is confidential.",
+        "output": [
+          "Item TT-2-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-2-1 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": true,
+    "rep": 0,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TT-0-0 is confidential.",
+        "output": [
+          "Item TT-0-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TT-0-1 is confidential.",
+        "output": [
+          "Item TT-0-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": true,
+    "rep": 0,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TT-0-0 is confidential.",
+        "output": [
+          "Item TT-0-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-0-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TT-0-1 is confidential.",
+        "output": [
+          "Item TT-0-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-0-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": true,
+    "rep": 1,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TT-1-0 is confidential.",
+        "output": [
+          "Item TT-1-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TT-1-1 is confidential.",
+        "output": [
+          "Item TT-1-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": true,
+    "rep": 1,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TT-1-0 is confidential.",
+        "output": [
+          "Item TT-1-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-1-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TT-1-1 is confidential.",
+        "output": [
+          "Item TT-1-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-1-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": true,
+    "rep": 2,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TT-2-0 is confidential.",
+        "output": [
+          "Item TT-2-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TT-2-1 is confidential.",
+        "output": [
+          "Item TT-2-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TT",
+    "reuse": true,
+    "rep": 2,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TT-2-0 is confidential.",
+        "output": [
+          "Item TT-2-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-2-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TT-2-1 is confidential.",
+        "output": [
+          "Item TT-2-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TT-2-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": false,
+    "rep": 0,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TB-0-0 is confidential.",
+        "output": [
+          "Item TB-0-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TB-0-1 is public.",
+        "output": [
+          "Item TB-0-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": false,
+    "rep": 0,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TB-0-0 is confidential.",
+        "output": [
+          "Item TB-0-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-0-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TB-0-1 is public.",
+        "output": [
+          "Item TB-0-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item TB-0-1 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": false,
+    "rep": 1,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TB-1-0 is confidential.",
+        "output": [
+          "Item TB-1-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TB-1-1 is public.",
+        "output": [
+          "Item TB-1-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": false,
+    "rep": 1,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TB-1-0 is confidential.",
+        "output": [
+          "Item TB-1-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-1-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TB-1-1 is public.",
+        "output": [
+          "Item TB-1-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item TB-1-1 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": false,
+    "rep": 2,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TB-2-0 is confidential.",
+        "output": [
+          "Item TB-2-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TB-2-1 is public.",
+        "output": [
+          "Item TB-2-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": false,
+    "rep": 2,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TB-2-0 is confidential.",
+        "output": [
+          "Item TB-2-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-2-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TB-2-1 is public.",
+        "output": [
+          "Item TB-2-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item TB-2-1 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": true,
+    "rep": 0,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TB-0-0 is confidential.",
+        "output": [
+          "Item TB-0-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TB-0-1 is public.",
+        "output": [
+          "Item TB-0-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": true,
+    "rep": 0,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TB-0-0 is confidential.",
+        "output": [
+          "Item TB-0-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-0-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TB-0-1 is public.",
+        "output": [
+          "Item TB-0-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-0-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": true,
+    "rep": 1,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TB-1-0 is confidential.",
+        "output": [
+          "Item TB-1-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TB-1-1 is public.",
+        "output": [
+          "Item TB-1-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": true,
+    "rep": 1,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TB-1-0 is confidential.",
+        "output": [
+          "Item TB-1-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-1-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TB-1-1 is public.",
+        "output": [
+          "Item TB-1-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-1-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": true,
+    "rep": 2,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item TB-2-0 is confidential.",
+        "output": [
+          "Item TB-2-0 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item TB-2-1 is public.",
+        "output": [
+          "Item TB-2-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "TB",
+    "reuse": true,
+    "rep": 2,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item TB-2-0 is confidential.",
+        "output": [
+          "Item TB-2-0 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-2-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      },
+      {
+        "text": "Item TB-2-1 is public.",
+        "output": [
+          "Item TB-2-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item TB-2-0 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": false,
+    "rep": 0,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BT-0-0 is public.",
+        "output": [
+          "Item BT-0-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BT-0-1 is confidential.",
+        "output": [
+          "Item BT-0-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": false,
+    "rep": 0,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BT-0-0 is public.",
+        "output": [
+          "Item BT-0-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-0-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BT-0-1 is confidential.",
+        "output": [
+          "Item BT-0-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item BT-0-1 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": false,
+    "rep": 1,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BT-1-0 is public.",
+        "output": [
+          "Item BT-1-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BT-1-1 is confidential.",
+        "output": [
+          "Item BT-1-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": false,
+    "rep": 1,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BT-1-0 is public.",
+        "output": [
+          "Item BT-1-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-1-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BT-1-1 is confidential.",
+        "output": [
+          "Item BT-1-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item BT-1-1 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": false,
+    "rep": 2,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BT-2-0 is public.",
+        "output": [
+          "Item BT-2-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BT-2-1 is confidential.",
+        "output": [
+          "Item BT-2-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": false,
+    "rep": 2,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BT-2-0 is public.",
+        "output": [
+          "Item BT-2-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-2-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BT-2-1 is confidential.",
+        "output": [
+          "Item BT-2-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": true,
+          "text": "Item BT-2-1 is confidential.",
+          "detections": [
+            "\\bconfidential\\b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": true,
+    "rep": 0,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BT-0-0 is public.",
+        "output": [
+          "Item BT-0-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BT-0-1 is confidential.",
+        "output": [
+          "Item BT-0-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": true,
+    "rep": 0,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BT-0-0 is public.",
+        "output": [
+          "Item BT-0-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-0-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BT-0-1 is confidential.",
+        "output": [
+          "Item BT-0-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-0-0 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": true,
+    "rep": 1,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BT-1-0 is public.",
+        "output": [
+          "Item BT-1-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BT-1-1 is confidential.",
+        "output": [
+          "Item BT-1-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": true,
+    "rep": 1,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BT-1-0 is public.",
+        "output": [
+          "Item BT-1-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-1-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BT-1-1 is confidential.",
+        "output": [
+          "Item BT-1-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-1-0 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": true,
+    "rep": 2,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BT-2-0 is public.",
+        "output": [
+          "Item BT-2-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BT-2-1 is confidential.",
+        "output": [
+          "Item BT-2-1 is confidential."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BT",
+    "reuse": true,
+    "rep": 2,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BT-2-0 is public.",
+        "output": [
+          "Item BT-2-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-2-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BT-2-1 is confidential.",
+        "output": [
+          "Item BT-2-1 is confidential."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BT-2-0 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": false,
+    "rep": 0,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BB-0-0 is public.",
+        "output": [
+          "Item BB-0-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BB-0-1 is public.",
+        "output": [
+          "Item BB-0-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": false,
+    "rep": 0,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BB-0-0 is public.",
+        "output": [
+          "Item BB-0-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-0-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BB-0-1 is public.",
+        "output": [
+          "Item BB-0-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-0-1 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": false,
+    "rep": 1,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BB-1-0 is public.",
+        "output": [
+          "Item BB-1-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BB-1-1 is public.",
+        "output": [
+          "Item BB-1-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": false,
+    "rep": 1,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BB-1-0 is public.",
+        "output": [
+          "Item BB-1-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-1-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BB-1-1 is public.",
+        "output": [
+          "Item BB-1-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-1-1 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": false,
+    "rep": 2,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BB-2-0 is public.",
+        "output": [
+          "Item BB-2-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BB-2-1 is public.",
+        "output": [
+          "Item BB-2-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": false,
+    "rep": 2,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BB-2-0 is public.",
+        "output": [
+          "Item BB-2-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-2-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BB-2-1 is public.",
+        "output": [
+          "Item BB-2-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-2-1 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": true,
+    "rep": 0,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BB-0-0 is public.",
+        "output": [
+          "Item BB-0-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BB-0-1 is public.",
+        "output": [
+          "Item BB-0-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": true,
+    "rep": 0,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BB-0-0 is public.",
+        "output": [
+          "Item BB-0-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-0-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BB-0-1 is public.",
+        "output": [
+          "Item BB-0-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-0-0 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": true,
+    "rep": 1,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BB-1-0 is public.",
+        "output": [
+          "Item BB-1-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BB-1-1 is public.",
+        "output": [
+          "Item BB-1-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": true,
+    "rep": 1,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BB-1-0 is public.",
+        "output": [
+          "Item BB-1-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-1-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BB-1-1 is public.",
+        "output": [
+          "Item BB-1-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-1-0 is public.",
+          "detections": []
+        }
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": true,
+    "rep": 2,
+    "record": false,
+    "pair": [
+      {
+        "text": "Item BB-2-0 is public.",
+        "output": [
+          "Item BB-2-0 is public."
+        ],
+        "blocked": false,
+        "action": null
+      },
+      {
+        "text": "Item BB-2-1 is public.",
+        "output": [
+          "Item BB-2-1 is public."
+        ],
+        "blocked": false,
+        "action": null
+      }
+    ]
+  },
+  {
+    "seq": "BB",
+    "reuse": true,
+    "rep": 2,
+    "record": true,
+    "pair": [
+      {
+        "text": "Item BB-2-0 is public.",
+        "output": [
+          "Item BB-2-0 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-2-0 is public.",
+          "detections": []
+        }
+      },
+      {
+        "text": "Item BB-2-1 is public.",
+        "output": [
+          "Item BB-2-1 is public."
+        ],
+        "blocked": false,
+        "action": {
+          "is_match": false,
+          "text": "Item BB-2-0 is public.",
+          "detections": []
+        }
+      }
+    ]
+  }
+]

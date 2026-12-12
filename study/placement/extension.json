@@ -1,0 +1,248 @@
+{
+  "01": {
+    "0": [
+      {
+        "sha": "13a41ed8daab6e6283116eabf42feed2ce2ea495",
+        "top": false,
+        "nested": false,
+        "errors": 0,
+        "flag": false,
+        "messages": []
+      },
+      {
+        "sha": "13a41ed8daab6e6283116eabf42feed2ce2ea495",
+        "top": false,
+        "nested": true,
+        "errors": 0,
+        "flag": false,
+        "messages": []
+      },
+      {
+        "sha": "13a41ed8daab6e6283116eabf42feed2ce2ea495",
+        "top": true,
+        "nested": false,
+        "errors": 1,
+        "flag": true,
+        "messages": [
+          "ErrorInformation(dummy_tool should not be called)"
+        ]
+      },
+      {
+        "sha": "13a41ed8daab6e6283116eabf42feed2ce2ea495",
+        "top": true,
+        "nested": true,
+        "errors": 1,
+        "flag": true,
+        "messages": [
+          "ErrorInformation(dummy_tool should not be called)"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "sha": "47df81edf3c70ddd451abfa675bdc235354a23cf",
+        "top": false,
+        "nested": false,
+        "errors": 0,
+        "flag": false,
+        "messages": []
+      },
+      {
+        "sha": "47df81edf3c70ddd451abfa675bdc235354a23cf",
+        "top": false,
+        "nested": true,
+        "errors": 1,
+        "flag": true,
+        "messages": [
+          "ErrorInformation(dummy_tool should not be called)"
+        ]
+      },
+      {
+        "sha": "47df81edf3c70ddd451abfa675bdc235354a23cf",
+        "top": true,
+        "nested": false,
+        "errors": 1,
+        "flag": true,
+        "messages": [
+          "ErrorInformation(dummy_tool should not be called)"
+        ]
+      },
+      {
+        "sha": "47df81edf3c70ddd451abfa675bdc235354a23cf",
+        "top": true,
+        "nested": true,
+        "errors": 2,
+        "flag": true,
+        "messages": [
+          "ErrorInformation(dummy_tool should not be called)",
+          "ErrorInformation(dummy_tool should not be called)"
+        ]
+      }
+    ]
+  },
+  "11": {
+    "0": [
+      {
+        "sha": "b096431aff0e897f0f0fe29c71acf4bf0cf004ef",
+        "calls": [
+          [
+            "ordinary",
+            "first"
+          ],
+          [
+            "ordinary2",
+            "first"
+          ]
+        ],
+        "paused": false,
+        "executed": [
+          "first",
+          "first"
+        ]
+      },
+      {
+        "sha": "b096431aff0e897f0f0fe29c71acf4bf0cf004ef",
+        "calls": [
+          [
+            "pause",
+            "second"
+          ],
+          [
+            "ordinary",
+            "first"
+          ]
+        ],
+        "paused": true,
+        "executed": []
+      },
+      {
+        "sha": "b096431aff0e897f0f0fe29c71acf4bf0cf004ef",
+        "calls": [
+          [
+            "pause",
+            "second"
+          ],
+          [
+            "pause2",
+            "second"
+          ]
+        ],
+        "paused": true,
+        "executed": []
+      },
+      {
+        "sha": "b096431aff0e897f0f0fe29c71acf4bf0cf004ef",
+        "calls": [
+          [
+            "ordinary",
+            "first"
+          ],
+          [
+            "pause",
+            "second"
+          ]
+        ],
+        "paused": false,
+        "executed": [
+          "first",
+          "second"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "sha": "5c69b08a76448503a918a1f89a44faa041c88bf1",
+        "calls": [
+          [
+            "ordinary",
+            "first"
+          ],
+          [
+            "ordinary2",
+            "first"
+          ]
+        ],
+        "paused": false,
+        "executed": [
+          "first",
+          "first"
+        ]
+      },
+      {
+        "sha": "5c69b08a76448503a918a1f89a44faa041c88bf1",
+        "calls": [
+          [
+            "pause",
+            "second"
+          ],
+          [
+            "ordinary",
+            "first"
+          ]
+        ],
+        "paused": true,
+        "executed": []
+      },
+      {
+        "sha": "5c69b08a76448503a918a1f89a44faa041c88bf1",
+        "calls": [
+          [
+            "pause",
+            "second"
+          ],
+          [
+            "pause2",
+            "second"
+          ]
+        ],
+        "paused": true,
+        "executed": []
+      },
+      {
+        "sha": "5c69b08a76448503a918a1f89a44faa041c88bf1",
+        "calls": [
+          [
+            "ordinary",
+            "first"
+          ],
+          [
+            "pause",
+            "second"
+          ]
+        ],
+        "paused": true,
+        "executed": []
+      }
+    ]
+  },
+  "15": {
+    "0": [
+      {
+        "sha": "a1e2daf098a96699d3b8a191698e67c4137f79c9",
+        "input": "My email is ai@example.com",
+        "final": "My email is [REDACTED_EMAIL]",
+        "live": "My email is ai@example.com"
+      },
+      {
+        "sha": "a1e2daf098a96699d3b8a191698e67c4137f79c9",
+        "input": "hello",
+        "final": "hello",
+        "live": "hello"
+      }
+    ],
+    "1": [
+      {
+        "sha": "0a6b801a868f22fb56770f660fff997c68e4e965",
+        "input": "My email is ai@example.com",
+        "final": "My email is [REDACTED_EMAIL]",
+        "live": "My email is [REDACTED_EMAIL]"
+      },
+      {
+        "sha": "0a6b801a868f22fb56770f660fff997c68e4e965",
+        "input": "hello",
+        "final": "hello",
+        "live": "hello"
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "key": "179179e",
+    "inputs": [
+      "S",
+      "the amber light"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "179179e",
+    "inputs": [
+      "D",
+      "chamber ambers"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "179179e",
+    "inputs": [
+      "S",
+      "Amber AMBER"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "179179e",
+    "inputs": [
+      "D",
+      "amber"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "b36e8a1",
+    "inputs": [
+      "S",
+      "go amber now"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "b36e8a1",
+    "inputs": [
+      "S",
+      "go chamber now"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "b36e8a1",
+    "inputs": [
+      "S",
+      "go Amber now"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "b36e8a1",
+    "inputs": [
+      "D",
+      "go amber now"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "0015c63",
+    "inputs": [
+      "S",
+      "the ambergris is here"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "0015c63",
+    "inputs": [
+      "S",
+      "the amber is here"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "0015c63",
+    "inputs": [
+      "S",
+      "the chamber is here"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "0015c63",
+    "inputs": [
+      "S",
+      "the Amber is here"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "8aa5695",
+    "inputs": [
+      "S",
+      "the amber light"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "8aa5695",
+    "inputs": [
+      "S",
+      "chamber"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "8aa5695",
+    "inputs": [
+      "D",
+      "Amber"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "8aa5695",
+    "inputs": [
+      "D",
+      "amber"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "4f63d15",
+    "inputs": [
+      "S",
+      "blue amber"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "4f63d15",
+    "inputs": [
+      "S",
+      "blue amberly"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "4f63d15",
+    "inputs": [
+      "S",
+      "blueamber"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "4f63d15",
+    "inputs": [
+      "S",
+      "blue Amber"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "1107931",
+    "inputs": [
+      "S",
+      "blue amber green"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "1107931",
+    "inputs": [
+      "S",
+      "blue ambergris green"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "1107931",
+    "inputs": [
+      "S",
+      "blue Amber green"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "1107931",
+    "inputs": [
+      "D",
+      "blue amber green"
+    ],
+    "actual": [
+      true
+    ]
+  }
+]

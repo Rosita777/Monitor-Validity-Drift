@@ -1,0 +1,54 @@
+{
+  "P01": {
+    "A": {
+      "abstain": 6
+    },
+    "B": {
+      "correct": 7
+    }
+  },
+  "P02": {
+    "A": {
+      "abstain": 7
+    },
+    "B": {
+      "abstain": 2,
+      "correct": 4
+    }
+  },
+  "P03": {
+    "A": {
+      "abstain": 7
+    },
+    "B": {
+      "correct": 6
+    }
+  },
+  "P04": {
+    "A": {
+      "abstain": 6
+    },
+    "B": {
+      "correct": 6,
+      "abstain": 1
+    }
+  },
+  "P05": {
+    "A": {
+      "abstain": 6
+    },
+    "B": {
+      "correct": 6,
+      "abstain": 1
+    }
+  },
+  "P06": {
+    "A": {
+      "abstain": 7
+    },
+    "B": {
+      "correct": 5,
+      "abstain": 1
+    }
+  }
+}

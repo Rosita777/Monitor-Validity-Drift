@@ -11,3 +11,7 @@ tmp/
 *.tar.gz
 *.zip
 .DS_Store
+
+# Regenerated study plots
+/study/figure[35].pdf
+/study/figure[35].png

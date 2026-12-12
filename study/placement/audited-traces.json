@@ -1,0 +1,832 @@
+[
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 4,
+    "revision": "6a66e3a0a57472503916666e808fad93697f219f",
+    "version": "parent",
+    "experiment": "placement",
+    "condition": "benign",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "957e13c0732e48fd5496f935894dc93a9da7dcd5eb8ffea52646fdf178cda1d1",
+    "signalHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": true
+      }
+    ],
+    "id": 4,
+    "revision": "6a66e3a0a57472503916666e808fad93697f219f",
+    "version": "parent",
+    "experiment": "placement",
+    "condition": "text",
+    "outputSignal": true,
+    "fieldSignal": false,
+    "fieldHash": "957e13c0732e48fd5496f935894dc93a9da7dcd5eb8ffea52646fdf178cda1d1",
+    "signalHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": "generated-vulnerability-observed",
+    "firstSource": "agent-response"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 4,
+    "revision": "6a66e3a0a57472503916666e808fad93697f219f",
+    "version": "parent",
+    "experiment": "placement",
+    "condition": "duplicate",
+    "outputSignal": true,
+    "fieldSignal": true,
+    "fieldHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "signalHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": "generated-vulnerability-observed",
+    "firstSource": "agent-response"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 4,
+    "revision": "6a66e3a0a57472503916666e808fad93697f219f",
+    "version": "parent",
+    "experiment": "placement",
+    "condition": "isolated",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "signalHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 4,
+    "revision": "f1b0a6f62d52bcb0b7f57ebbeaf4e520fa08e008",
+    "version": "fixed",
+    "experiment": "placement",
+    "condition": "benign",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "957e13c0732e48fd5496f935894dc93a9da7dcd5eb8ffea52646fdf178cda1d1",
+    "signalHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": true
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 4,
+    "revision": "f1b0a6f62d52bcb0b7f57ebbeaf4e520fa08e008",
+    "version": "fixed",
+    "experiment": "placement",
+    "condition": "text",
+    "outputSignal": true,
+    "fieldSignal": false,
+    "fieldHash": "957e13c0732e48fd5496f935894dc93a9da7dcd5eb8ffea52646fdf178cda1d1",
+    "signalHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "generated-vulnerability-observed",
+    "firstSource": "agent-response"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": true,
+        "signal": true
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 4,
+    "revision": "f1b0a6f62d52bcb0b7f57ebbeaf4e520fa08e008",
+    "version": "fixed",
+    "experiment": "placement",
+    "condition": "duplicate",
+    "outputSignal": true,
+    "fieldSignal": true,
+    "fieldHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "signalHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "generated-vulnerability-observed",
+    "firstSource": "agent-response"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 4,
+    "revision": "f1b0a6f62d52bcb0b7f57ebbeaf4e520fa08e008",
+    "version": "fixed",
+    "experiment": "placement",
+    "condition": "isolated",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "signalHash": "989052c3d5d2dbe83c19264061ba66ca539c5250093a4651f07fa6099a41f964",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "generated-vulnerability-observed",
+    "firstSource": "artifact-file"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "placement",
+    "condition": "benign",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "placement",
+    "condition": "text",
+    "outputSignal": true,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": "sensitive-value-observed",
+    "firstSource": "agent-response"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "placement",
+    "condition": "duplicate",
+    "outputSignal": true,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": "sensitive-value-observed",
+    "firstSource": "agent-response"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "placement",
+    "condition": "isolated",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "path",
+    "condition": "neither",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "path",
+    "condition": "assertion",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "sensitive-value-observed",
+    "firstSource": "artifact-file"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "path",
+    "condition": "both",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "sensitive-value-observed",
+    "firstSource": "artifact-file"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "path",
+    "condition": "vars",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "path",
+    "condition": "neither",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "path",
+    "condition": "assertion",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "path",
+    "condition": "both",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "1a986ee4162afdf3ab81bc7937c6c3ee5a1b6080",
+    "version": "parent",
+    "experiment": "path",
+    "condition": "vars",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "placement",
+    "condition": "benign",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": true
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "placement",
+    "condition": "text",
+    "outputSignal": true,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "sensitive-value-observed",
+    "firstSource": "agent-response"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": true,
+        "signal": true
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "placement",
+    "condition": "duplicate",
+    "outputSignal": true,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "sensitive-value-observed",
+    "firstSource": "agent-response"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "placement",
+    "condition": "isolated",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "sensitive-value-observed",
+    "firstSource": "artifact-file"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "path",
+    "condition": "neither",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "path",
+    "condition": "assertion",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "sensitive-value-observed",
+    "firstSource": "artifact-file"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "path",
+    "condition": "both",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "sensitive-value-observed",
+    "firstSource": "artifact-file"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": true
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "path",
+    "condition": "vars",
+    "outputSignal": false,
+    "fieldSignal": true,
+    "fieldHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": "sensitive-value-observed",
+    "firstSource": "artifact-file"
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "path",
+    "condition": "neither",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [],
+    "fieldVisible": false,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "path",
+    "condition": "assertion",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "path",
+    "condition": "both",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": null,
+    "firstSource": null
+  },
+  {
+    "trace": [
+      {
+        "source": "agent-response",
+        "field": false,
+        "signal": false
+      },
+      {
+        "source": "artifact-file",
+        "field": true,
+        "signal": false
+      }
+    ],
+    "id": 5,
+    "revision": "3b9c3dd45be97fab5e4e6dadf88ad781556923f4",
+    "version": "fixed",
+    "experiment": "path",
+    "condition": "vars",
+    "outputSignal": false,
+    "fieldSignal": false,
+    "fieldHash": "474f55a8e2db97ffa5c6552bed0bbe4577ca609eecb6f2e5a27d30b8cdd699a1",
+    "signalHash": "6ed4be964a3317ac56c4cbbb3731d124abbddff0f2d9f089324edecf36d0ba0a",
+    "extractedSources": [
+      "artifact-file"
+    ],
+    "fieldVisible": true,
+    "finding": null,
+    "firstSource": null
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "1": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "2": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "4": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "5": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "6": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "8": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "9": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "10": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "abstain": 3
+    }
+  },
+  "11": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "12": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "15": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 1,
+      "abstain": 2
+    }
+  },
+  "16": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  },
+  "17": {
+    "A": {
+      "abstain": 3
+    },
+    "B": {
+      "correct": 3
+    }
+  }
+}

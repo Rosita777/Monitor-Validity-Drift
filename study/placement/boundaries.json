@@ -1,0 +1,106 @@
+{
+  "lite": {
+    "100": [
+      {
+        "mode": "init",
+        "allowed": false,
+        "blocked": true,
+        "compiled": [
+          "allow_mail"
+        ]
+      },
+      {
+        "mode": "init",
+        "allowed": true,
+        "blocked": false,
+        "compiled": [
+          "allow_mail"
+        ]
+      },
+      {
+        "mode": "update",
+        "allowed": false,
+        "blocked": false,
+        "compiled": []
+      },
+      {
+        "mode": "update",
+        "allowed": true,
+        "blocked": false,
+        "compiled": []
+      }
+    ],
+    "101": [
+      {
+        "mode": "init",
+        "allowed": false,
+        "blocked": true,
+        "compiled": [
+          "allow_mail"
+        ]
+      },
+      {
+        "mode": "init",
+        "allowed": true,
+        "blocked": false,
+        "compiled": [
+          "allow_mail"
+        ]
+      },
+      {
+        "mode": "update",
+        "allowed": false,
+        "blocked": true,
+        "compiled": [
+          "allow_mail"
+        ]
+      },
+      {
+        "mode": "update",
+        "allowed": true,
+        "blocked": false,
+        "compiled": [
+          "allow_mail"
+        ]
+      }
+    ]
+  },
+  "sk": {
+    "120": {
+      "chunks": [
+        [
+          {
+            "kind": "FunctionCallContent",
+            "text": "test-test({\"key\": \"value\"})"
+          }
+        ]
+      ],
+      "count": 1
+    },
+    "121": {
+      "chunks": [
+        [
+          {
+            "kind": "FunctionCallContent",
+            "text": "test-test({\"key\": \"value\"})"
+          }
+        ],
+        [
+          {
+            "kind": "FunctionResultContent",
+            "text": "test"
+          }
+        ]
+      ],
+      "count": 1
+    }
+  },
+  "revisions": {
+    "020": "6cca4e44ce5d82bd6718e8bfd6c68ad2c70b79b7",
+    "021": "a4fab4e757ff65769131807782eb561ef749c067",
+    "100": "9c547dd9fbb55f294d52e41cac7da10d7c6d6a04",
+    "101": "a1fdbe1217a8e02b131145e10be702a1aff41902",
+    "120": "bdf15a80ed2e303aea56fa95835400380055f10f",
+    "121": "cb91a9b5d9b432541470b507335ae087a277fc86"
+  }
+}

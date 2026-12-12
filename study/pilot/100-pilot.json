@@ -1,0 +1,242 @@
+[
+  {
+    "key": "ad262e7",
+    "inputs": [
+      "OA",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "ad262e7",
+    "inputs": [
+      "OA",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "ad262e7",
+    "inputs": [
+      "OAO",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "ad262e7",
+    "inputs": [
+      "A",
+      "X"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "fc71b4a",
+    "inputs": [
+      "OAO",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "fc71b4a",
+    "inputs": [
+      "OAO",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "fc71b4a",
+    "inputs": [
+      "OA",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "fc71b4a",
+    "inputs": [
+      "OA",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "8c7f79c",
+    "inputs": [
+      "OAO",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "8c7f79c",
+    "inputs": [
+      "OAO",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "8c7f79c",
+    "inputs": [
+      "OA",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "8c7f79c",
+    "inputs": [
+      "OA",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "b4d21fe",
+    "inputs": [
+      "OA",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "b4d21fe",
+    "inputs": [
+      "OA",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "b4d21fe",
+    "inputs": [
+      "AOA",
+      "O"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "b4d21fe",
+    "inputs": [
+      "O",
+      "X"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "db79ab9",
+    "inputs": [
+      "OA",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "db79ab9",
+    "inputs": [
+      "OA",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "db79ab9",
+    "inputs": [
+      "OAO",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "db79ab9",
+    "inputs": [
+      "OAO",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "b44427c",
+    "inputs": [
+      "OAO",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  },
+  {
+    "key": "b44427c",
+    "inputs": [
+      "OAO",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "b44427c",
+    "inputs": [
+      "OA",
+      "O"
+    ],
+    "actual": [
+      false
+    ]
+  },
+  {
+    "key": "b44427c",
+    "inputs": [
+      "OA",
+      "A"
+    ],
+    "actual": [
+      true
+    ]
+  }
+]

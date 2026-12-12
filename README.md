@@ -1,14 +1,20 @@
-# Monitor-Validity Drift Artifact
+# When LLM Safety Checks Give False Assurance
 
-This anonymous artifact supports the paper's main empirical claims about
-monitor-validity drift in LLM and agent safety frameworks. It contains a small,
-auditable subset of the project code: deterministic probes, representative
-before/after reproductions, known-pattern fixture checks, and the tables needed
-to connect the artifact to the paper.
+The [study directory](study/README.md) contains the current evidence, reader
+materials and offline analysis. Run the following from the repository root
+using Python 3.10 or later. No API keys or model downloads are needed.
 
-No API keys, model access, or private services are required for the included
-quick checks. The optional source-level reproductions download public GitHub
-revisions by commit SHA.
+    python3 study/verify.py
+
+This command checks the 72 recorded executions against the published coding,
+recomputes the control comparisons and scores the archived generation pilot.
+See the study guide for the scope of each result and figure instructions.
+
+## Earlier source reproductions
+
+The original release below provides three executable source examples and a
+fixture validator. Its E1/E2/E3 tiers describe the original endpoint ledger.
+The current study reports paired measurements separately.
 
 ## What Is Included
 
@@ -22,11 +28,6 @@ revisions by commit SHA.
 - `data/`: CSV summaries of the confirmed corpus, validation controls, and
   source revisions used by the artifact.
 - `tests/`: artifact smoke tests and a local CrewAI unit reproduction.
-
-The full paper corpus contains 18 confirmed cases. This artifact intentionally
-does not vendor every upstream project or every mining script. It provides the
-main runnable checks a reviewer needs to audit the evidence path without a large
-environment.
 
 ## Quick Start
 
@@ -114,9 +115,3 @@ not be read as live blocking bypasses.
 
 `data/validation_controls.csv` records controls used to bound common overclaims.
 These counts are not prevalence or recall estimates.
-
-## Anonymity
-
-This artifact is prepared for anonymous review. It intentionally excludes local
-paths, credentials, advisory conversations, private mining caches, and paper
-build products.

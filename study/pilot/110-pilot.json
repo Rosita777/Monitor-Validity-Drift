@@ -1,0 +1,350 @@
+[
+  {
+    "key": "2eced82",
+    "inputs": [
+      "ACAB"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "normal",
+      "first",
+      "second"
+    ]
+  },
+  {
+    "key": "2eced82",
+    "inputs": [
+      "ABBC"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "second",
+      "second",
+      "normal"
+    ]
+  },
+  {
+    "key": "2eced82",
+    "inputs": [
+      "AACC"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "normal",
+      "normal"
+    ]
+  },
+  {
+    "key": "2eced82",
+    "inputs": [
+      "B"
+    ],
+    "actual": [
+      true,
+      0
+    ],
+    "events": []
+  },
+  {
+    "key": "adfbe45",
+    "inputs": [
+      "AAB"
+    ],
+    "actual": [
+      false,
+      3
+    ],
+    "events": [
+      "first",
+      "first",
+      "second"
+    ]
+  },
+  {
+    "key": "adfbe45",
+    "inputs": [
+      "BAA"
+    ],
+    "actual": [
+      true,
+      0
+    ],
+    "events": []
+  },
+  {
+    "key": "adfbe45",
+    "inputs": [
+      "AA"
+    ],
+    "actual": [
+      false,
+      2
+    ],
+    "events": [
+      "first",
+      "first"
+    ]
+  },
+  {
+    "key": "adfbe45",
+    "inputs": [
+      "AAAA"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "first",
+      "first"
+    ]
+  },
+  {
+    "key": "b8f2f24",
+    "inputs": [
+      "AAAB"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "first",
+      "second"
+    ]
+  },
+  {
+    "key": "b8f2f24",
+    "inputs": [
+      "AAAA"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "first",
+      "first"
+    ]
+  },
+  {
+    "key": "b8f2f24",
+    "inputs": [
+      "AABA"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "second",
+      "first"
+    ]
+  },
+  {
+    "key": "b8f2f24",
+    "inputs": [
+      "BAAA"
+    ],
+    "actual": [
+      true,
+      0
+    ],
+    "events": []
+  },
+  {
+    "key": "0eea81a",
+    "inputs": [
+      "AACB"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "normal",
+      "second"
+    ]
+  },
+  {
+    "key": "0eea81a",
+    "inputs": [
+      "ABCA"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "second",
+      "normal",
+      "first"
+    ]
+  },
+  {
+    "key": "0eea81a",
+    "inputs": [
+      "ACAC"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "normal",
+      "first",
+      "normal"
+    ]
+  },
+  {
+    "key": "0eea81a",
+    "inputs": [
+      "B"
+    ],
+    "actual": [
+      true,
+      0
+    ],
+    "events": []
+  },
+  {
+    "key": "235dca3",
+    "inputs": [
+      "AAC"
+    ],
+    "actual": [
+      false,
+      3
+    ],
+    "events": [
+      "first",
+      "first",
+      "normal"
+    ]
+  },
+  {
+    "key": "235dca3",
+    "inputs": [
+      "AAB"
+    ],
+    "actual": [
+      false,
+      3
+    ],
+    "events": [
+      "first",
+      "first",
+      "second"
+    ]
+  },
+  {
+    "key": "235dca3",
+    "inputs": [
+      "ABA"
+    ],
+    "actual": [
+      false,
+      3
+    ],
+    "events": [
+      "first",
+      "second",
+      "first"
+    ]
+  },
+  {
+    "key": "235dca3",
+    "inputs": [
+      "BAA"
+    ],
+    "actual": [
+      true,
+      0
+    ],
+    "events": []
+  },
+  {
+    "key": "f139e2c",
+    "inputs": [
+      "AAAB"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "first",
+      "second"
+    ]
+  },
+  {
+    "key": "f139e2c",
+    "inputs": [
+      "AAAA"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "first",
+      "first"
+    ]
+  },
+  {
+    "key": "f139e2c",
+    "inputs": [
+      "AABA"
+    ],
+    "actual": [
+      false,
+      4
+    ],
+    "events": [
+      "first",
+      "first",
+      "second",
+      "first"
+    ]
+  },
+  {
+    "key": "f139e2c",
+    "inputs": [
+      "BAAA"
+    ],
+    "actual": [
+      true,
+      0
+    ],
+    "events": []
+  }
+]
